@@ -36,11 +36,19 @@ Meu nome é Gabriel Pedrão Catapane e estou em constante aprendizado.
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github" />
+    <img src="https://skillicons.dev/icons?i=git,github,aws" />
   </a>
 </p>
 
 <img src="[https://www.credly.com/embedded_badge/d4fe3b3e-d52a-4880-9cc9-c8bd0eaae880](https://www.credly.com/embedded_badge/d4fe3b3e-d52a-4880-9cc9-c8bd0eaae880)" />
+
+### 💻 SISTEMAS OPERACIONAIS
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=windows,linux" />
+  </a>
+</p>
 
 ### 🪪 LICENÇAS
 <img src="https://images.credly.com/images/f25ec9d4-c59d-49b9-944a-f160012e81cd/image.png" width="120" alt="Badge Credly">
